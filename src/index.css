@@ -92,5 +92,7 @@ body {
 
 /* Remove scrollbars globally */
 ::-webkit-scrollbar { display: none; }
--ms-overflow-style: none;
-scrollbar-width: none;
+html, body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
